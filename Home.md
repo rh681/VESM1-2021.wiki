@@ -1,0 +1,1 @@
+# Hér er allt um VESM1-2021 (Verksmiðja 1)
